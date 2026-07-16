@@ -1,7 +1,7 @@
 jupyter
 pandas
 pydantic
-mcp[cli] == 1.25.0
+mcp[cli] == 1.28.1
 requests
 transformers
 huggingface-hub
